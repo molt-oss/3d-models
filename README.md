@@ -1,6 +1,6 @@
 # 3Dモデル集
 
-## [まぐろおとこ](characters/magurootoko/)
+## [まぐろおとこ](https://github.com/molt-oss/3d-models/tree/main/characters/magurootoko)
 
 一尾のマグロに、たくましい腕と銀色の脚。足元は黒い革靴。
 
@@ -17,4 +17,4 @@
 | Blenderでポーズや動きを編集する | [Blender版 v2 ・ .blend](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/magurootoko-fighter-v2.blend) | 26.1 MiB |
 | ゲームや3Dビューアで動かす | [Blender版 v2.1 ・ GLB](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/magurootoko-fighter-v2.1.glb) | 49.3 MiB |
 
-[Tripo版の目を見比べる](characters/magurootoko/tripo/)　／　[三面図とリグの使い方](characters/magurootoko/)　／　[SHA-256](characters/magurootoko/SHA256SUMS)
+[Tripo版の目を見比べる](https://github.com/molt-oss/3d-models/tree/main/characters/magurootoko/tripo)　／　[三面図とリグの使い方](https://github.com/molt-oss/3d-models/tree/main/characters/magurootoko)　／　[SHA-256](characters/magurootoko/SHA256SUMS)

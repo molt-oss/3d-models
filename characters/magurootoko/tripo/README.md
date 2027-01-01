@@ -1,6 +1,6 @@
 # まぐろおとこ　Tripo版
 
-[まぐろおとこの全モデル](../)　／　[利用規約](../LICENSE.md)
+[まぐろおとこの全モデル](https://github.com/molt-oss/3d-models/tree/main/characters/magurootoko)　／　[利用規約](../LICENSE.md)
 
 | 原版 v1 | 金色の目 v1.1 |
 | :---: | :---: |
@@ -16,4 +16,4 @@
 2. オブジェクトモードで、左目の `Gaze.L` または右目の `Gaze.R` を選びます。左右は本人から見た向きです。
 3. 横を向かせるには `R` → `Z` → `12` → `Enter` で12度回転します。`Alt` + `R` で元の向きに戻ります。目の縁の `Socket.L` と `Socket.R` は固定したままで使います。
 
-どちらのGLBにも必要なテクスチャが入っています。全身を動かす場合は[格闘アクション付きのBlender版](../#blender版)をお使いください。
+どちらのGLBにも必要なテクスチャが入っています。全身を動かす場合は[格闘アクション付きのBlender版](https://github.com/molt-oss/3d-models/tree/main/characters/magurootoko#blender版)をお使いください。
