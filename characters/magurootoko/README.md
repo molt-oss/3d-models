@@ -4,20 +4,22 @@
 
 **商用利用、改変、再配布、販売ができます。** 個人・法人ともに利用料、事前の申請、利用報告は不要です。クレジット表記は任意です。各モデルに[利用規約 v1.0](LICENSE.md)が適用されます。
 
-## [Blender版 v3.3　相撲必殺技セット](https://github.com/molt-oss/3d-models/tree/main/characters/magurootoko/blender/sumo-v3.3)
+## [Blender版 v4　相撲必殺技セット](https://github.com/molt-oss/3d-models/tree/main/characters/magurootoko/blender/sumo-v4)
 
-![腰を落として踏み切り、土俵の外まで飛ぶスーパー頭突き](blender/sumo-v3.3/preview.png)
+[![まぐろおとこの張り手、スーパー頭突き、尻落とし](blender/sumo-v4/preview.png)](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v4/magurootoko-sumo-v4.mp4)
 
-[モデルと撮影セットをダウンロード](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v3.3/magurootoko-sumo-v3.3.blend)　／　[アクションだけをダウンロード](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v3.3/magurootoko-sumo-actions-v3.3.blend)　／　[操作ガイド](https://github.com/molt-oss/3d-models/tree/main/characters/magurootoko/blender/sumo-v3.3)
+[モデルと撮影セットをダウンロード](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v4/magurootoko-sumo-v4.blend)　／　[アクションだけをダウンロード](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v4/magurootoko-sumo-actions-v4.blend)　／　[操作ガイド](https://github.com/molt-oss/3d-models/tree/main/characters/magurootoko/blender/sumo-v4)
 
-Blender 5.2 でモデル本体を開き、スペースキーを押すと3技を順に再生できます。v2 の格闘モーションとリグも収録しています。
+Blender 5.2 で本体を開き、スペースキーを押すと3技を続けて再生できます。v4の動きはアクション10～13に収録し、従来の01～09も残しました。
 
-| 動画 | 通し再生のフレーム（30 fps） | 見どころ |
+| 動画 | 通し版のフレーム（30 fps） | 見どころ |
 | --- | ---: | --- |
-| [張り手](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v3.3/clips/06-riptide-palms.mp4) | 1～96 | 左右交互に12発。[正面からの動き](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v3.3/clips/06-palms-front.mp4) |
-| [スーパー頭突き](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v3.3/clips/07-bluefin-missile.mp4) | 97～198 | 踏み切りから反転までに腰が 3 m 前進。[旧版との比較](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v3.3/clips/07-distance-comparison.mp4) |
-| [尻落とし](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v3.3/clips/08-tidal-drop.mp4) | 199～292 | 空中で脚を前に出し、お尻から着地 |
-| [3技の通し再生](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v3.3/magurootoko-sumo-v3.3.mp4) | 1～292 | 約9.73秒。技ごとにチャプター付き |
+| [連続張り手](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v4/clips/10-riptide-palms.mp4) | 1～84 | 初撃まで0.40秒。左右交互に打ち、12発目の前に大きくためて、右手で押し込みます。 |
+| [スーパー頭突き](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v4/clips/11-bluefin-missile.mp4) | 85～164 | 踏み切りから0.70秒で腰が3.30 m前進。尾びれをしならせて元の構えに戻ります。 |
+| [尻落とし](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v4/clips/12-tidal-drop.mp4) | 165～242 | お尻が床に着くのは205。両脚と尾びれが遅れて跳ねます。 |
+| [3技の通し再生](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v4/magurootoko-sumo-v4.mp4) | 1～242 | 約8.07秒、1440×1080、60 fps、無音。 |
+
+[v3.3とv4を見比べる](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v4/clips/v3.3-vs-v4.mp4)　／　[飛距離・接地などの計測結果](blender/sumo-v4/MEASUREMENTS.md)　／　[旧版 v3.3](https://github.com/molt-oss/3d-models/tree/main/characters/magurootoko/blender/sumo-v3.3)
 
 ## Tripo版
 
