@@ -1,0 +1,16 @@
+*.blend[0-9]*
+*.blend@
+*.tmp
+renders/
+__pycache__/
+Thumbs.db
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.ppk
+id_ed25519*
+id_rsa*
+.ssh/
