@@ -1,6 +1,23 @@
 # まぐろおとこ
 
-[モデル一覧に戻る](../../)　／　[ファイルの照合用 SHA-256](SHA256SUMS)
+[モデル一覧に戻る](../../)　／　[まぐろおとこ利用規約](LICENSE.md)　／　[ファイルの照合用 SHA-256](SHA256SUMS)
+
+**商用利用、改変、再配布、販売ができます。** 個人・法人ともに利用料、事前の申請、利用報告は不要です。クレジット表記は任意です。各モデルに[利用規約 v1.0](LICENSE.md)が適用されます。
+
+## Tripo版
+
+| 原版 v1 | 金色の目 v1.1 |
+| :---: | :---: |
+| ![原版の丸く黒い目と開いた口](tripo/original-face.png) | ![金色の虹彩と光沢のある黒い瞳](tripo/amber-face.png) |
+| [原版のGLBをダウンロード](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/tripo/magurootoko-tripo-v1.glb) | [金色の目のGLBをダウンロード](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/tripo/magurootoko-tripo-amber-v1.1.glb) |
+
+**金色の目 v1.1** は、Tripo原版の短い魚体と上向きの尾を残し、Blenderで眼球、顔の質感、手指を整えたモデルです。指は左右5本ずつ。眼球は `Gaze.L` と `Gaze.R` に分かれ、片方ずつ回転できます。全身の骨格とアニメーションは含みません。
+
+**原版 v1** は、正面・左側面・背面の画像からTripo Studioで生成した初期モデルです。左右とも指は4本で、リグとアニメーションはありません。4Kテクスチャ3枚を収録しています。
+
+[同じ角度から全身を見比べる・視線の動かし方](tripo/)
+
+![Tripo原版。腕を水平に広げた姿を正面、左側面、背面から撮影](tripo/views.png)
 
 ## Blender版
 
@@ -33,11 +50,3 @@ Blender 5.2.2 LTSで制作。編集用の v2 を開き、スペースキーで�
 | `05 Bind pose` | 静止 | 腕を左右に広げた基準姿勢 |
 
 書き出し版の GLB v2.1 には、関節を曲げたときの手足の厚みを保つ補正が入っています。再生時はボーンとモーフの両方を有効にしてください。
-
-## Tripo原版
-
-![Tripo原版。腕を水平に広げた姿を正面、左側面、背面から撮影](tripo/views.png)
-
-[Tripo原版の GLB をダウンロード](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/tripo/magurootoko-tripo-v1.glb)
-
-正面・左側面・背面の画像からTripo Studioで生成した初期モデルです。大きく開いた口、短い魚体、真上に伸びる尾が特徴です。左右とも指は4本で、リグとアニメーションはありません。4Kテクスチャ3枚を収録しています。
