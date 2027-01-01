@@ -3,4 +3,5 @@
 SHA256SUMS text eol=lf
 *.blend binary
 *.glb binary
+*.mp4 binary
 *.png binary

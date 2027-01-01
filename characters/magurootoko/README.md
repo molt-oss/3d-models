@@ -4,6 +4,21 @@
 
 **商用利用、改変、再配布、販売ができます。** 個人・法人ともに利用料、事前の申請、利用報告は不要です。クレジット表記は任意です。各モデルに[利用規約 v1.0](LICENSE.md)が適用されます。
 
+## [Blender版 v3.3　相撲必殺技セット](https://github.com/molt-oss/3d-models/tree/main/characters/magurootoko/blender/sumo-v3.3)
+
+![腰を落として踏み切り、土俵の外まで飛ぶスーパー頭突き](blender/sumo-v3.3/preview.png)
+
+[モデルと撮影セットをダウンロード](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v3.3/magurootoko-sumo-v3.3.blend)　／　[アクションだけをダウンロード](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v3.3/magurootoko-sumo-actions-v3.3.blend)　／　[操作ガイド](https://github.com/molt-oss/3d-models/tree/main/characters/magurootoko/blender/sumo-v3.3)
+
+Blender 5.2 でモデル本体を開き、スペースキーを押すと3技を順に再生できます。v2 の格闘モーションとリグも収録しています。
+
+| 動画 | 通し再生のフレーム（30 fps） | 見どころ |
+| --- | ---: | --- |
+| [張り手](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v3.3/clips/06-riptide-palms.mp4) | 1～96 | 左右交互に12発。[正面からの動き](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v3.3/clips/06-palms-front.mp4) |
+| [スーパー頭突き](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v3.3/clips/07-bluefin-missile.mp4) | 97～198 | 踏み切りから反転までに腰が 3 m 前進。[旧版との比較](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v3.3/clips/07-distance-comparison.mp4) |
+| [尻落とし](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v3.3/clips/08-tidal-drop.mp4) | 199～292 | 空中で脚を前に出し、お尻から着地 |
+| [3技の通し再生](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v3.3/magurootoko-sumo-v3.3.mp4) | 1～292 | 約9.73秒。技ごとにチャプター付き |
+
 ## Tripo版
 
 | 原版 v1 | 金色の目 v1.1 |
@@ -23,7 +38,7 @@
 
 ![Blender版。両腕を下ろした姿を正面、左側面、背面から撮影](blender/views.png)
 
-[編集用 .blend をダウンロード](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/magurootoko-fighter-v2.blend)　／　[アニメーション付き GLB をダウンロード](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/magurootoko-fighter-v2.1.glb)
+[編集用 v2 .blend をダウンロード](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/magurootoko-fighter-v2.blend)　／　[アニメーション付き GLB v2.1 をダウンロード](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/magurootoko-fighter-v2.1.glb)
 
 魚体から尾びれまでを細長く整え、左右の目と両手の指を独立して動かせるようにした格闘モデルです。ボーンは56本、指は左右5本ずつ。テクスチャ5枚をそれぞれのファイルに収録しています。
 

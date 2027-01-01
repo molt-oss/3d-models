@@ -10,8 +10,20 @@
 
 **商用利用・改変・再配布・販売OK。** クレジット表記は任意です。[まぐろおとこ利用規約](characters/magurootoko/LICENSE.md)
 
+### [相撲必殺技セット v3.3](https://github.com/molt-oss/3d-models/tree/main/characters/magurootoko/blender/sumo-v3.3)
+
+[![まぐろおとこが革靴で踏み切り、水平になって土俵の外まで飛ぶ様子](characters/magurootoko/blender/sumo-v3.3/preview.png)](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v3.3/clips/07-bluefin-missile.mp4)
+
+左右12発の張り手、3 m 飛ぶスーパー頭突き、空中からの尻落としを収録しました。
+
+[3技の動画を見る](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v3.3/magurootoko-sumo-v3.3.mp4)　／　[頭突きの飛距離を新旧で比べる](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v3.3/clips/07-distance-comparison.mp4)　／　[再生とアクションの取り込み方](https://github.com/molt-oss/3d-models/tree/main/characters/magurootoko/blender/sumo-v3.3)
+
+### ダウンロード
+
 | 用途 | ダウンロード | 容量 |
 | --- | --- | ---: |
+| 相撲の3技をモデルとカメラ付きで再生する | [Blender版 v3.3 ・ .blend](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v3.3/magurootoko-sumo-v3.3.blend) | 27.9 MiB |
+| 手元のBlender版 v2 に技を追加する | [アクション集 v3.3 ・ .blend](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/sumo-v3.3/magurootoko-sumo-actions-v3.3.blend) | 1.6 MiB |
 | 元の丸い魚体のまま、左右の目を動かす | [Tripo版・金色の目 v1.1 ・ GLB](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/tripo/magurootoko-tripo-amber-v1.1.glb) | 20.6 MiB |
 | 初期の造形をそのまま見る | [Tripo原版 v1 ・ GLB](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/tripo/magurootoko-tripo-v1.glb) | 16.3 MiB |
 | Blenderでポーズや動きを編集する | [Blender版 v2 ・ .blend](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/magurootoko/blender/magurootoko-fighter-v2.blend) | 26.1 MiB |
