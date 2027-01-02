@@ -49,7 +49,7 @@
 
 | 用途 | ダウンロード | 容量 |
 | --- | --- | ---: |
-| 顔、髪、指を動かしてポーズを作る | [Smile 03 ・ 全身モデル](https://github.com/molt-oss/3d-models/releases/download/tsunako-smile03-flow02/Tsunako_Smile03.blend) | 154.5 MiB |
+| 表情や指を動かす、歩く、小走りする | [Smile 03 ・ 全身モデル](https://github.com/molt-oss/3d-models/releases/download/tsunako-smile03-flow02/Tsunako_Smile03.blend) | 154.5 MiB |
 | 疾走、蹴り、跳躍、着地をそのまま再生する | [FLOW 02 ・ モデルと動作](https://github.com/molt-oss/3d-models/releases/download/tsunako-smile03-flow02/Tsunako_Flow_02_Rig.blend) | 171.9 MiB |
 | 手元の FLOW 02 リグに動きを取り込む | [FLOW 02 ・ アクション9本](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/tsunako/blender/flow-02/Tsunako_Flow_02_Actions.blend) | 5.9 MiB |
 
