@@ -1,0 +1,151 @@
+{
+  "character": "Tsunako",
+  "version": "02",
+  "fps": 24,
+  "range": [
+    0,
+    479
+  ],
+  "collection": "Tsunako | FLOW 02",
+  "rig": "Tsunako_Flow_02_Rig.blend",
+  "rig_sha256": "ead59368e9b3542efb0cd4eeb7b846f2837d8f88cb1db705529d0f2c5c874c37",
+  "library": "Tsunako_Flow_02_Actions.blend",
+  "library_sha256": "1f41410ab4f0143c146de1ca5d0f8582719c774228e47c85161ddb8b937eb9d6",
+  "tracks": {
+    "Tsunako | Rig": {
+      "target": "OBJECT",
+      "name": "Gale / Flow | Landing support",
+      "curves": 318,
+      "points": 132500,
+      "start": 0,
+      "last": 479,
+      "data_sha256": "bc525bed592267341e4e42ced54e3dc314c644f07f1a0dc12c60ea0221070339"
+    },
+    "TsunakoHair05": {
+      "target": "OBJECT",
+      "name": "Gale / Flow | Acceleration and yaw",
+      "curves": 72,
+      "points": 34560,
+      "start": 0,
+      "last": 479,
+      "data_sha256": "474e7a11cb3d3ff695c2a9c1a8ecf4df597a2a387dabd3d01b149b62fbffa8dd"
+    },
+    "Sailor | joined fall": {
+      "target": "KEY",
+      "name": "Flow | Sailor | joined fall",
+      "curves": 8,
+      "points": 3840,
+      "start": 0,
+      "last": 479,
+      "data_sha256": "d94230ac4344e7d6689678399e880ef526351dd466816541db1eee510e1a6d7d"
+    },
+    "Scarf | split tail.R": {
+      "target": "KEY",
+      "name": "Flow | Scarf | split tail.R",
+      "curves": 4,
+      "points": 1920,
+      "start": 0,
+      "last": 479,
+      "data_sha256": "a475771084c8ae3454dd5ef81c270926d0225a05bda735ea221ffa5f595c5ba5"
+    },
+    "Scarf | split tail.L": {
+      "target": "KEY",
+      "name": "Flow | Scarf | split tail.L",
+      "curves": 4,
+      "points": 1920,
+      "start": 0,
+      "last": 479,
+      "data_sha256": "f649cfdc1d8e310a3fc9c23fa04d4ec5c2faf221896fd59ff4b428adcba436a4"
+    },
+    "Bell sleeve | woven cuff.R": {
+      "target": "KEY",
+      "name": "Flow | Bell sleeve | woven cuff.R",
+      "curves": 19,
+      "points": 9120,
+      "start": 0,
+      "last": 479,
+      "data_sha256": "7e427e6fb1753f7b20434f7dca95ddfb9de29408b446d47bb2c00288461e2ce5"
+    },
+    "Bell sleeve | woven cuff.L": {
+      "target": "KEY",
+      "name": "Flow | Bell sleeve | woven cuff.L",
+      "curves": 19,
+      "points": 9120,
+      "start": 0,
+      "last": 479,
+      "data_sha256": "d3fbe6e6026dc482a87711887204be1c2a6e03f57a8c581d994442ea608a763e"
+    },
+    "Skirt | sixteen pleats and lining": {
+      "target": "KEY",
+      "name": "Flow | Skirt | sixteen pleats and lining",
+      "curves": 13,
+      "points": 6240,
+      "start": 0,
+      "last": 479,
+      "data_sha256": "fe85bc95bbc80a4e04d4cd653deabaf1b2940fd39c6786b6d81ffe317de57789"
+    },
+    "Tsunako_Bob05": {
+      "target": "KEY",
+      "name": "Flow | Tsunako_Bob05",
+      "curves": 483,
+      "points": 231840,
+      "start": 0,
+      "last": 479,
+      "data_sha256": "f9836bac3b84057494dc26773dc359bbef61218496eb24f4507ca4b6820e1682"
+    }
+  },
+  "phases": {
+    "preload": [
+      47,
+      57
+    ],
+    "push": [
+      58,
+      68
+    ],
+    "drive": [
+      69,
+      148
+    ],
+    "brake": [
+      149,
+      161
+    ],
+    "pivot": [
+      162,
+      171
+    ],
+    "kick": [
+      172,
+      187
+    ],
+    "jump": [
+      206,
+      248
+    ],
+    "charge": [
+      249,
+      307
+    ],
+    "rush": [
+      308,
+      347
+    ],
+    "punch": [
+      348,
+      368
+    ],
+    "rebound": [
+      383,
+      416
+    ],
+    "land": [
+      417,
+      438
+    ],
+    "recover": [
+      439,
+      479
+    ]
+  }
+}
