@@ -33,7 +33,6 @@
 
 配布データは現状のまま提供します。配布者は、法令で認められる範囲で、利用によって生じた損害について責任を負いません。
 
-## よければ
+## クレジットの例
 
-表記する場合は「[つなこ / molt-oss](https://github.com/molt-oss/3d-models/tree/main/characters/tsunako)」など、作品に合う形でどうぞ。
-つなこがどこで何をしているのか、教えてもらえるとうれしいです。
+つなこのクレジットは任意です。表記する場合は「[つなこ / molt-oss](https://github.com/molt-oss/3d-models/tree/main/characters/tsunako)」や、X のアカウント名「[@moltikuji](https://x.com/moltikuji)」だけでも構いません。
