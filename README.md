@@ -35,17 +35,19 @@
 
 ## [つなこ](https://github.com/molt-oss/3d-models/tree/main/characters/tsunako)
 
-青いボブに魚の髪留め、白いセーラー服と水色のスカーフ。表情を作る **Smile 03** と、走って跳んで着地する **FLOW 02** を Blender で編集できます。
+青いボブに魚の髪留め、白いセーラー服と水色のスカーフ。Smile 03 の表情や歩行と、FLOW 02 の疾走から着地までをひとつのモデルにまとめました。
 
-| 全身 | 4つの笑顔 | ピース |
-| :---: | :---: | :---: |
-| [![つなこの全身](characters/tsunako/blender/smile-03/Full.png)](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/tsunako/blender/smile-03/Orbit.mp4) | [![微笑み、笑顔、照れ笑い、声を上げて笑う顔](characters/tsunako/blender/smile-03/Smiles.png)](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/tsunako/blender/smile-03/Smiles.mp4) | ![目を閉じてピースするつなこ](characters/tsunako/blender/smile-03/V-sign.png) |
+**[つなこ 統合版 01 をダウンロード（Blender・223.6 MiB）](https://github.com/molt-oss/3d-models/releases/download/tsunako-unified-01/Tsunako_Unified_01.blend)**　／　[再生手順と検証結果](characters/tsunako/blender/unified-01/README.md)
 
-[笑顔の変化を8秒で見る](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/tsunako/blender/smile-03/Smiles.mp4)　／　[一周動画](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/tsunako/blender/smile-03/Orbit.mp4)　／　[着地のスロー比較](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/tsunako/blender/flow-02/Landing.mp4)
+| 照れ笑い | 小走り | 疾走 | 着地 |
+| :---: | :---: | :---: | :---: |
+| ![照れ笑い](characters/tsunako/blender/unified-01/shy.png) | ![小走り](characters/tsunako/blender/unified-01/jog.png) | ![疾走](characters/tsunako/blender/unified-01/flow150.png) | ![着地](characters/tsunako/blender/unified-01/flow428.png) |
+
+旧版の作例　[笑顔の変化を8秒で見る](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/tsunako/blender/smile-03/Smiles.mp4)　／　[一周動画](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/tsunako/blender/smile-03/Orbit.mp4)　／　[着地のスロー比較](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/tsunako/blender/flow-02/Landing.mp4)
 
 **商用利用・改変・再配布・販売OK。** つなこのクレジット表記は任意です。[つなこ利用規約と歩行モーションのライセンス](characters/tsunako/LICENSE.md)
 
-### つなこをダウンロード
+### 旧版の個別ファイル
 
 | 用途 | ダウンロード | 容量 |
 | --- | --- | ---: |
@@ -53,4 +55,4 @@
 | 疾走、蹴り、跳躍、着地をそのまま再生する | [FLOW 02 ・ モデルと動作](https://github.com/molt-oss/3d-models/releases/download/tsunako-smile03-flow02/Tsunako_Flow_02_Rig.blend) | 171.9 MiB |
 | 手元の FLOW 02 リグに動きを取り込む | [FLOW 02 ・ アクション9本](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/tsunako/blender/flow-02/Tsunako_Flow_02_Actions.blend) | 5.9 MiB |
 
-[表情とリグの使い方](https://github.com/molt-oss/3d-models/tree/main/characters/tsunako)　／　[配布ファイルの SHA-256](characters/tsunako/blender/SHA256SUMS)
+[表情とリグの使い方](https://github.com/molt-oss/3d-models/tree/main/characters/tsunako)　／　[旧版の SHA-256](characters/tsunako/blender/SHA256SUMS)

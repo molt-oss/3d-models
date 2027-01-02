@@ -2,21 +2,29 @@
 
 青い髪の先に水色のグラデーション。前髪と胸元に、おそろいの魚を付けています。
 
-| 全身 | 表情 | 手と顔 |
-| :---: | :---: | :---: |
-| ![全身の正面](blender/smile-03/Full.png) | ![4種類の笑顔](blender/smile-03/Smiles.png) | ![笑顔とピース](blender/smile-03/V-sign.png) |
+**[つなこ 統合版 01 をダウンロード（Blender・223.6 MiB）](https://github.com/molt-oss/3d-models/releases/download/tsunako-unified-01/Tsunako_Unified_01.blend)** ・ [再生手順と検証結果](blender/unified-01/README.md) ・ [SHA-256](blender/unified-01/SHA256SUMS)
 
-## Blender で開く
+| 照れ笑い | 小走り | 疾走 | 着地 |
+| :---: | :---: | :---: | :---: |
+| ![照れ笑い](blender/unified-01/shy.png) | ![小走り](blender/unified-01/jog.png) | ![疾走](blender/unified-01/flow150.png) | ![着地](blender/unified-01/flow428.png) |
 
-初めて触る方は **Smile 03** を選んでください。どちらの全身モデルも Blender 5.2.2 LTS で保存した単体ファイルで、テクスチャを内蔵しています。下のリンクから必要な `.blend` を直接ダウンロードできます。
+## 統合版 01 を開く
+
+Smile 03 と FLOW 02 をひとつにまとめた、テクスチャ内蔵の Blender 5.2.2 LTS ファイルです。開いた直後は笑顔を手動で編集できます。下の表情・歩行の操作は統合版でも使えます。
+
+疾走から着地までを見るには、`Tsunako | Rig` のアクションを `Tsunako | 05 FLOW 02` に変更し、**0〜479 フレーム、24 fps** に設定します。シーンのカメラは `Camera | FLOW 02` を選びます。スカーフの揺れと重なり補正は `NeDO | Scarf` で調整できます。
+
+別の動作に移る前に `Tsunako | 00 Reset` を選んで1フレーム目に戻してください。表情と歩行の再生は **30 fps** です。
+
+**商用利用・改変・再配布・販売OK。** つなこのクレジット表記は任意です。[利用規約](LICENSE.md) ・ [歩行モーションの MIT ライセンス](GAIT-MIT.md)
+
+## 旧版の個別ファイル
 
 | 用途 | ダウンロード | 容量 |
 | --- | --- | ---: |
 | 表情や指を動かす、歩く、小走りする | [Smile 03 ・ 全身モデル](https://github.com/molt-oss/3d-models/releases/download/tsunako-smile03-flow02/Tsunako_Smile03.blend) | 154.5 MiB |
 | 疾走、蹴り、跳躍、着地をそのまま再生する | [FLOW 02 ・ モデルと動作](https://github.com/molt-oss/3d-models/releases/download/tsunako-smile03-flow02/Tsunako_Flow_02_Rig.blend) | 171.9 MiB |
 | 手元の FLOW 02 リグに動きを取り込む | [FLOW 02 ・ アクション9本](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/tsunako/blender/flow-02/Tsunako_Flow_02_Actions.blend) | 5.9 MiB |
-
-**商用利用・改変・再配布・販売OK。** つなこのクレジット表記は任意です。[利用規約](LICENSE.md) ・ [歩行モーションの MIT ライセンス](GAIT-MIT.md)
 
 ## Smile 03　表情を作る
 
@@ -52,7 +60,7 @@
 
 ループ用の終端キーは歩行の再生範囲の1コマ先にあります。髪の揺れは収録動作に合わせたキーフレームで、強さは `06 Hair motion` で調整できます。手動ポーズへ戻すときは `Tsunako | 00 Reset` を1フレーム目で適用してから外してください。
 
-## FLOW 02　着地を調整する
+## 旧版の FLOW 02 単体ファイルで着地を調整する
 
 [![着地で腰が一番低くなる428フレーム目](blender/flow-02/Landing.png)](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/tsunako/blender/flow-02/Landing.mp4)
 
@@ -67,4 +75,4 @@
 
 着地のタイミングの参考に [Quaternius / KinemIQ](https://github.com/Kinemiq/free-game-animations) の Jump Landing（CC0）と [ACCAD / The Ohio State University](https://accad.osu.edu/research/motion-lab/mocap-system-and-data) の Open Motion Project（[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)）を使用しました。
 
-[モデル3点の SHA-256](blender/SHA256SUMS) ・ [リポジトリ内の作例とデータの SHA-256](SHA256SUMS) ・ [3Dモデル集に戻る](../../README.md)
+[旧版3点の SHA-256](blender/SHA256SUMS) ・ [リポジトリ内の作例とデータの SHA-256](SHA256SUMS) ・ [3Dモデル集に戻る](../../README.md)

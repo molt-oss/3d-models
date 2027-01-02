@@ -25,7 +25,7 @@
 
 ## 歩行モーションのライセンス
 
-歩行モーションの元になった [Gait Motion](https://github.com/na-bey/gait-motion) には [MIT ライセンス](GAIT-MIT.md) が適用されます。対象部分を複製・再配布する際は、著作権表示と許諾文を残してください。両モデル内のテキスト `01 | Gait Motion MIT License` にも同じ文面があります。
+歩行モーションの元になった [Gait Motion](https://github.com/na-bey/gait-motion) には [MIT ライセンス](GAIT-MIT.md) が適用されます。対象部分を複製・再配布する際は、著作権表示と許諾文を残してください。統合版および旧版の全身モデル内のテキスト `01 | Gait Motion MIT License` にも同じ文面があります。
 
 ## 権利と免責
 
