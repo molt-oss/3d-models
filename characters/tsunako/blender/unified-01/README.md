@@ -4,6 +4,12 @@
 
 以前のファイルを使って作ったシーンを編集したいときに、同じバージョンをダウンロードできます。
 
+## つなこ 02
+
+[Blender ファイル（234.2 MiB）](https://github.com/molt-oss/3d-models/releases/download/tsunako-unified-02/Tsunako_Unified_02.blend) ・ [SHA-256](../unified-02/SHA256SUMS)
+
+歩きや小走りに合わせてスカート、袖、スカーフが揺れます。疾走中の髪や衣装の動きは現在のモデルと一部異なります。
+
 ## つなこ 01
 
 [Blender ファイル（223.6 MiB）](https://github.com/molt-oss/3d-models/releases/download/tsunako-unified-01/Tsunako_Unified_01.blend) ・ [SHA-256](SHA256SUMS)

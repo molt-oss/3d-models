@@ -6,7 +6,7 @@
 | :---: | :---: | :---: |
 | [![つなこの4種類の笑顔](blender/smile-03/Smiles.png)](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/tsunako/blender/smile-03/Smiles.mp4) | ![目を閉じてピース](blender/smile-03/V-sign.png) | [![小走りするつなこ](blender/unified-02/Jog.png)](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/tsunako/blender/unified-02/Walk-Jog.mp4) |
 
-**[つなこをダウンロード（.blend・234.2 MiB）](https://github.com/molt-oss/3d-models/releases/download/tsunako-unified-02/Tsunako_Unified_02.blend)**　／　[笑顔の動画](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/tsunako/blender/smile-03/Smiles.mp4)　／　[歩きと小走りの動画](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/tsunako/blender/unified-02/Walk-Jog.mp4)　／　[全身を一周して見る](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/tsunako/blender/smile-03/Orbit.mp4)
+**[つなこをダウンロード（.blend・244.8 MiB）](https://github.com/molt-oss/3d-models/releases/download/tsunako-unified-03/Tsunako_Unified_03.blend)**　／　[笑顔の動画](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/tsunako/blender/smile-03/Smiles.mp4)　／　[歩きと小走りの動画](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/tsunako/blender/unified-02/Walk-Jog.mp4)　／　[全身を一周して見る](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/tsunako/blender/smile-03/Orbit.mp4)
 
 Blender 5.2.2 LTS で保存しています。モデル、テクスチャ、表情、動き、カメラをひとつのファイルに収録しました。追加のアドオンは不要です。
 
@@ -49,7 +49,15 @@ Blender 5.2.2 LTS で保存しています。モデル、テクスチャ、表�
 
 本体のカスタムプロパティで、動きを再生しながら強さを調整できます。スカートは `NeDO | Skirt`、袖は `NeDO | Sleeves`、スカーフは `NeDO | Scarf` です。0 にすると、その部分の追加の揺れを止められます。
 
-揺れは歩行、小走り、疾走のアニメーションに合わせて記録済みです。新しく作ったポーズや動きに合わせて自動で計算する機能はありません。激しい動きでは、袖が髪やスカーフに重なる場面があります。
+揺れは歩行、小走り、疾走のアニメーションに合わせて記録済みです。新しく作ったポーズや動きに合わせて自動で計算する機能はありません。
+
+## 疾走と着地を近くで見る
+
+| 腕を振り上げる瞬間 | 腰を落として着地する瞬間 |
+| :---: | :---: |
+| ![腕に沿って毛先が浮く様子](blender/unified-03/Hair.png) | ![着地でスカートの裾が広がる様子](blender/unified-03/Crouch.png) |
+
+疾走のアクションを選び、228フレーム目と428フレーム目で一時停止すると、腕の動きに合わせて毛先が持ち上がり、着地でスカートのひだが広がる様子を確認できます。
 
 ## 素材の出典と配布ファイル
 
@@ -57,4 +65,4 @@ Blender 5.2.2 LTS で保存しています。モデル、テクスチャ、表�
 - 着地の参考に [Quaternius / KinemIQ](https://github.com/Kinemiq/free-game-animations) の Jump Landing（CC0）と [ACCAD / The Ohio State University](https://accad.osu.edu/research/motion-lab/mocap-system-and-data) の Open Motion Project（[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)）を使用しています。
 - 衣装の揺れの計算には [NeDO](https://github.com/zhojyu/nedo) の学習済み最適化器を使用しています。
 
-[ダウンロードの照合用 SHA-256](blender/unified-02/SHA256SUMS)　／　[旧版のつなこ](blender/unified-01/README.md)　／　[モデル一覧](../../README.md)
+[ダウンロードの照合用 SHA-256](blender/unified-03/SHA256SUMS)　／　[旧版のつなこ](blender/unified-01/README.md)　／　[モデル一覧](../../README.md)

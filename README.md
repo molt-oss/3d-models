@@ -10,7 +10,7 @@ Blender で表情やポーズをつけたり、収録アニメーションをそ
 | :---: | :---: | :---: | :---: |
 | ![つなこの照れ笑い](characters/tsunako/blender/unified-01/shy.png) | ![歩くつなこ](characters/tsunako/blender/unified-02/Walk.png) | ![小走りのつなこ](characters/tsunako/blender/unified-02/Jog.png) | ![ジャンプから着地するつなこ](characters/tsunako/blender/unified-02/Landing.png) |
 
-**[つなこをダウンロード（Blender・234.2 MiB）](https://github.com/molt-oss/3d-models/releases/download/tsunako-unified-02/Tsunako_Unified_02.blend)**　／　[歩きと小走りを動画で見る](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/tsunako/blender/unified-02/Walk-Jog.mp4)　／　[表情と動きの付け方](characters/tsunako/README.md)
+**[つなこをダウンロード（Blender・244.8 MiB）](https://github.com/molt-oss/3d-models/releases/download/tsunako-unified-03/Tsunako_Unified_03.blend)**　／　[歩きと小走りを動画で見る](https://github.com/molt-oss/3d-models/raw/refs/heads/main/characters/tsunako/blender/unified-02/Walk-Jog.mp4)　／　[表情と動きの付け方](characters/tsunako/README.md)
 
 ## [まぐろおとこ](characters/magurootoko/README.md)
 
